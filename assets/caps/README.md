@@ -1,10 +1,7 @@
-# NICAPS catalogue images
+# NICAPS product renders
 
-Upload the four existing original PNGs directly into this folder, keeping their original filenames. No conversion or redrawing is needed.
+Joey, Ulster Bus and DeLorean each have seven web-optimised WebP renders taken from the supplied all-angle PNG ZIP files. The catalogue uses the 02-front-45-degree view; detail dialogs offer all seven angles via buttons, thumbnails, keyboard arrows and touch gestures. Images are compressed for the web without changing the designs or cropping.
 
-- `Compact H&W Crane Trucker Cap.png`
-- `Retro Time Machine Trucker Cap.png`
-- `joey-cap-02-front-45-degree.png`
-- `Royal Blue Trucker Cap with Smaller Bus Patch.png`
+Harland & Wolff: awaiting the approved cap image. The existing placeholder will automatically be replaced when `Compact H&W Crane Trucker Cap.png` is uploaded into this directory.
 
-The catalogue loads these files automatically and displays a clearly labelled temporary placeholder if an image is missing. Product detail dialogs reuse the same image. These are photorealistic design renders, not photography of manufactured stock.
+These are photorealistic design renders, not photography of manufactured stock.
